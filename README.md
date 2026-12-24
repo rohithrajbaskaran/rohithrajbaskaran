@@ -11,7 +11,7 @@ Now focused on testing whether IT controls actually work, and automating the evi
 [![Portfolio][badge-portfolio]][portfolio]
 [![Email][badge-email]][email]
 
-<sub>Toronto, ON &nbsp;·&nbsp; Open to IT audit, GRC, technology risk, and tech consulting roles</sub>
+<sub>Toronto, ON &nbsp;·&nbsp; CompTIA Security+ &nbsp;·&nbsp; Open to IT audit, GRC, technology risk, IAM, and security analyst roles</sub>
 
 </div>
 
@@ -23,14 +23,25 @@ In my engineering roles, I worked on the build side of IT controls: deploying re
 - **Frameworks in practice:** I map controls to COBIT 2019 and NIST CSF 2.0, and align AI governance with the NIST AI RMF
 - **Audit automation:** I'm building Python and pandas tests that check full populations of access and change records, not samples
 
+## Experience
+
+**Data Analyst Intern** · Plutus Consultancy · Sep 2025 – Dec 2025<br>
+Automated data extraction, validation, and reporting in Python and SQL, cutting report turnaround from 2 days to 3 hours.
+
+**Associate Consultant Intern** · Virtusa · Jul 2025 – Sep 2025<br>
+On a loan-servicing rollout at a Canadian bank, built a Python and SQL tool that reconciled source and target systems and caught 1,000+ data mapping mismatches.
+
+**Software Engineering Intern** · Dinetap · Jun 2024 – Sep 2024<br>
+Validated JWT authentication and API integrations, and wrote automated test suites that reached 92% code coverage in a CI/CD pipeline.
+
 ## Projects
 
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
-| [ITGC Audit Agent](https://github.com/rohithrajbaskaran/itgc-audit-agent) | Multi-agent AI system that automates IT general controls testing for access and change management, maps findings to COBIT 2019 and NIST CSF 2.0, and keeps a human auditor in the loop | Python, LangGraph, Claude API, pandas, Streamlit |
-| [RAG Pipeline for IT Incident Resolution](https://github.com/rohithrajbaskaran/incident-resolution) | Matches new IT incidents to past ones using vector embeddings and cosine similarity, and returns the closest match with a confidence score | all-MiniLM-L6-v2, React, Node.js, Express, MongoDB |
+| [ITGC Audit Agent](https://github.com/rohithrajbaskaran/itgc-audit-agent) | Multi-agent AI system that automates IT general controls testing for access and change management, maps findings to COBIT 2019 and NIST CSF 2.0, and keeps a human auditor in the loop. **Caught all 50 planted exceptions with no false positives** on synthetic data covering 1,012 accounts and 200 change tickets | Python, LangGraph, Claude API, pandas, Streamlit |
+| [IT Incident Resolution Search](https://github.com/rohithrajbaskaran/incident-resolution) | Matches new IT incidents to past ones using vector embeddings and cosine similarity, and returns the closest match with a confidence score | Python, Flask, PostgreSQL (pgvector), all-MiniLM-L6-v2, React |
 | [Job Application Autofiller](https://github.com/rohithrajbaskaran/job_application_autofiller) | Chrome extension that detects and fills job application forms using 25+ field-matching rules, cutting entry time from minutes to seconds | JavaScript, Chrome Extension (Manifest V3), DOM APIs |
-| [Log Analyzer](https://github.com/rohithrajbaskaran/logAnalyzer) | Analyzes Apache and Nginx access logs | Bash |
+| [Log Analyzer](https://github.com/rohithrajbaskaran/logAnalyzer) | Summarizes Apache and Nginx access logs: top IPs, status codes, 404 errors, and requests per hour | Bash, awk |
 
 
 ## Toolkit
@@ -49,9 +60,13 @@ In my engineering roles, I worked on the build side of IT controls: deploying re
 **B.Sc. Computer Science** · Toronto Metropolitan University (formerly Ryerson) · 2023 – 2025<br>
 <sub>Coursework: Computer Networks & Security · Database Design · Operating Systems · Software Engineering · Machine Learning</sub>
 
+**CompTIA Security+** · May 2026
+
 **AWS Certified Cloud Practitioner** · Amazon Web Services · May 2025
 
-**Security+** · CompTIA · May 2026
+## Writing
+
+- [What GRC Actually Is (and Why It's More Than Checkbox Compliance)](https://rohithrajbaskaran.github.io/portfolio/blog/grc-beyond-checkbox-compliance.html) · October 2026
 
 <!-- Links -->
 [linkedin]: https://www.linkedin.com/in/rohithraj-baskaran-89029820b/
@@ -94,5 +109,4 @@ In my engineering roles, I worked on the build side of IT controls: deploying re
 [badge-nodejs]: https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white
 [badge-flask]: https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white
 [badge-graphql]: https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white
-
 
