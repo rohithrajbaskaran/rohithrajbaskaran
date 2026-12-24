@@ -25,13 +25,13 @@ In my engineering roles, I worked on the build side of IT controls: deploying re
 
 ## Experience
 
-**Data Analyst Intern** · Plutus Consultancy · Sep 2025 – Dec 2025<br>
+**Data Analyst Intern** · Plutus Consultancy <br>
 Automated data extraction, validation, and reporting in Python and SQL, cutting report turnaround from 2 days to 3 hours.
 
-**Associate Consultant Intern** · Virtusa · Jul 2025 – Sep 2025<br>
+**Associate Consultant Intern** · Virtusa <br>
 On a loan-servicing rollout at a Canadian bank, built a Python and SQL tool that reconciled source and target systems and caught 1,000+ data mapping mismatches.
 
-**Software Engineering Intern** · Dinetap · Jun 2024 – Sep 2024<br>
+**Software Engineering Intern** · Dinetap <br>
 Validated JWT authentication and API integrations, and wrote automated test suites that reached 92% code coverage in a CI/CD pipeline.
 
 ## Projects
