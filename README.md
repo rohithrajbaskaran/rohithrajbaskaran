@@ -60,7 +60,7 @@ Validated JWT authentication and API integrations, and wrote automated test suit
 **B.Sc. Computer Science** · Toronto Metropolitan University (formerly Ryerson) · 2023 – 2025<br>
 <sub>Coursework: Computer Networks & Security · Database Design · Operating Systems · Software Engineering · Machine Learning</sub>
 
-**CompTIA Security+** · May 2026
+**CompTIA Security+** · Jan 2027
 
 **AWS Certified Cloud Practitioner** · Amazon Web Services · May 2025
 
